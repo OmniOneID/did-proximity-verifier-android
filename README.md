@@ -1,4 +1,4 @@
-# Verifier AOS Guide
+# Verifier Android Guide
 
 ## Overview
 This document is a guide for the OpenDID **proximity Verifier** Android application.
@@ -85,7 +85,7 @@ file in `app/libs/` and update the file name in `app/build.gradle`.
 
 ChangeLog can be found :
 <br>
-- [Verifier AOS](CHANGELOG.md)
+- [Verifier Android](CHANGELOG.md)
 
 ## OpenDID Demonstration Videos <br>
 To watch our demonstration videos of the OpenDID system in action, please visit our [Demo Repository](https://github.com/OmniOneID/did-demo-server). <br>

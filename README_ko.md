@@ -1,4 +1,4 @@
-# Verifier AOS 가이드
+# Verifier Android 가이드
 
 ## 개요
 이 문서는 OpenDID **근접(proximity) 검증** 안드로이드 앱에 대한 가이드입니다.
@@ -80,7 +80,7 @@ source/did-proximity-verifier-android/
 
 ## 변경 이력
 
-- [Verifier AOS](CHANGELOG.md)
+- [Verifier Android](CHANGELOG.md)
 
 ## OpenDID 시연 영상 <br>
 OpenDID 시스템의 시연 영상은 [Demo Repository](https://github.com/OmniOneID/did-demo-server) 에서 확인할 수 있습니다. <br>
