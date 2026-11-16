@@ -11,7 +11,7 @@ android {
         }
     }
 
-    def major = 1
+    def major = 3
     def minor = 0
     def patch = 0
 
@@ -62,7 +62,7 @@ android {
 }
 
 dependencies {
-    implementation files('libs/proximity-reader-1.0.0.aar')
+    implementation files('libs/proximity-reader-3.0.0.aar')
     implementation libs.annotation
     implementation libs.upokecenter.cbor
     implementation libs.spongycastle.core
